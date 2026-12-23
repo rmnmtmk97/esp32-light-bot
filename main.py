@@ -39,7 +39,7 @@ async def watchdog_loop():
             continue
         if time.time() - state["last_seen"] > TIMEOUT_SEC and state["status"] != "offline":
             state["status"] = "offline"
-            await notify_tg("🔌 Світла немає 🔌")
+            await notify_tg("🔌🇷🇺💩  Світла немає  🇷🇺💩🔌")
 
 @app.on_event("startup")
 async def on_startup():
