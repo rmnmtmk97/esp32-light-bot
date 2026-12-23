@@ -28,7 +28,7 @@ async def heartbeat(event: str = "heartbeat", x_api_key: str = Header(default=""
     state["status"] = "online"
 
     if event == "boot" or prev == "offline":
-        await notify_tg("🇺🇦 💡💡💡  СВІТЛО Є  💡💡💡 🇺🇦")
+        await notify_tg("🇺🇦 💡  СВІТЛО Є  💡 🇺🇦")
 
     return {"ok": True}
 
